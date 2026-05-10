@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" data-page="maintenance">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maintenance Plans | Williams Air</title>
+  <meta name="description" content="Seasonal HVAC maintenance and tune-up information from Williams Air." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <canvas id="airfield" aria-hidden="true"></canvas>
+  <div class="cursor-aura" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="Williams Air home"><img src="assets/logo-on-dark.png" alt="Williams Air" /></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="services.html">Services</a>
+      <a href="maintenance.html" aria-current="page">Maintenance</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="header-cta magnetic" href="contact.html">Request service</a>
+  </header>
+
+  <main>
+    <section class="page-hero section-dark compact-hero" id="top">
+      <div class="hero-mesh" aria-hidden="true"></div>
+      <div class="page-copy reveal-up">
+        <p class="eyebrow">Preventive HVAC care</p>
+        <h1>Maintenance that keeps comfort predictable.</h1>
+        <p>Preventive service helps homeowners catch problems early, improve airflow, and prepare equipment before the season becomes demanding.</p>
+      </div>
+    </section>
+
+    <section class="plan-studio section-light">
+      <div class="section-kicker reveal-up">Interactive planner</div>
+      <div class="split-intro"><h2 class="reveal-up">A maintenance page customers can actually use.</h2><p class="reveal-up">Toggle each season to show what Williams Air checks and why it matters.</p></div>
+      <div class="planner">
+        <div class="planner-tabs reveal-up" role="tablist" aria-label="Seasonal maintenance tabs">
+          <button class="planner-tab active" type="button" data-plan="spring">Spring</button>
+          <button class="planner-tab" type="button" data-plan="summer">Summer</button>
+          <button class="planner-tab" type="button" data-plan="fall">Fall</button>
+          <button class="planner-tab" type="button" data-plan="winter">Winter</button>
+        </div>
+        <div class="planner-card glass-card reveal-up" id="planner-card">
+          <span>Spring cooling preparation</span>
+          <h2>Before the first heat wave</h2>
+          <p>Cooling startup checks can catch clogged drains, electrical wear, airflow restriction, and weak performance before the system runs hard.</p>
+          <ul><li>Condensate drain review</li><li>Coil and airflow inspection</li><li>Thermostat and startup testing</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="maintenance-benefits section-dark">
+      <div class="sticky-copy reveal-up"><p class="section-kicker">Why it matters</p><h2>Small checks can prevent big surprises.</h2><p>Customers often wait until the house is uncomfortable. This section turns maintenance into a clear value instead of a vague plan.</p></div>
+      <div class="benefit-list">
+        <article class="stack-card reveal-up"><span>01</span><h3>Fewer emergency calls</h3><p>Potential issues are easier to address when equipment is not already under maximum seasonal load.</p></article>
+        <article class="stack-card reveal-up"><span>02</span><h3>Cleaner airflow</h3><p>Filters, coils, blowers, and airflow pathways affect comfort, energy use, and indoor air quality.</p></article>
+        <article class="stack-card reveal-up"><span>03</span><h3>Longer equipment life</h3><p>Consistent maintenance helps reduce strain and gives homeowners a clearer picture of system condition.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-dark">
+    <div><img src="assets/logo-on-dark.png" alt="Williams Air" /><p>Family owned and operated HVAC care.</p></div>
+    <div class="footer-links"><a href="index.html">Home</a><a href="services.html">Services</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></div>
+    <a class="back-top" href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

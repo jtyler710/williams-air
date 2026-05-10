@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" data-page="contact">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Williams Air | HVAC Service Request</title>
+  <meta name="description" content="Contact Williams Air for heating, cooling, maintenance, and indoor air quality service." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <canvas id="airfield" aria-hidden="true"></canvas>
+  <div class="cursor-aura" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="Williams Air home"><img src="assets/logo-on-dark.png" alt="Williams Air" /></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="services.html">Services</a>
+      <a href="maintenance.html">Maintenance</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <a class="header-cta magnetic" href="contact.html">Request service</a>
+  </header>
+
+  <main>
+    <section class="page-hero section-dark compact-hero" id="top">
+      <div class="hero-mesh" aria-hidden="true"></div>
+      <div class="page-copy reveal-up">
+        <p class="eyebrow">Contact Williams Air</p>
+        <h1>Request heating or cooling service.</h1>
+        <p>This page includes a polished contact form, service selector, and preview-friendly submission behavior. Connect it to your real form backend before going live.</p>
+      </div>
+    </section>
+
+    <section class="contact-page section-light">
+      <div class="contact-card reveal-up glass-card">
+        <h2>Service request</h2>
+        <p>Tell Williams Air what is happening with your system. Add your real phone number, email, and service area in the HTML when ready.</p>
+        <div class="contact-list"><span>Heating service</span><span>Cooling service</span><span>Maintenance</span><span>Indoor air quality</span></div>
+      </div>
+      <form class="contact-form light-form reveal-up" id="contact-form">
+        <label>Name<input name="name" required autocomplete="name" placeholder="Your name" /></label>
+        <label>Email<input name="email" required type="email" autocomplete="email" placeholder="you@example.com" /></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="(555) 012-4427" /></label>
+        <label>Service<select name="service"><option>AC repair or cooling</option><option>Heating service</option><option>Maintenance tune-up</option><option>Indoor air quality</option><option>Not sure yet</option></select></label>
+        <label class="full">Message<textarea name="message" rows="6" maxlength="600" placeholder="Tell us what is happening with your system..."></textarea><small><span id="char-count">0</span>/600</small></label>
+        <button class="btn btn-primary magnetic full" type="submit">Create service request</button>
+        <p class="form-status full" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer section-dark">
+    <div><img src="assets/logo-on-dark.png" alt="Williams Air" /><p>Family owned and operated HVAC service.</p></div>
+    <div class="footer-links"><a href="index.html">Home</a><a href="services.html">Services</a><a href="maintenance.html">Maintenance</a><a href="reviews.html">Reviews</a></div>
+    <a class="back-top" href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

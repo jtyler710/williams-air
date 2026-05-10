@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-page="reviews">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Customer Reviews | Williams Air</title>
+  <meta name="description" content="Review highlights and customer experience for Williams Air HVAC service." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <canvas id="airfield" aria-hidden="true"></canvas>
+  <div class="cursor-aura" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="Williams Air home"><img src="assets/logo-on-dark.png" alt="Williams Air" /></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="services.html">Services</a>
+      <a href="maintenance.html">Maintenance</a>
+      <a href="reviews.html" aria-current="page">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="header-cta magnetic" href="contact.html">Request service</a>
+  </header>
+
+  <main>
+    <section class="page-hero section-dark compact-hero" id="top">
+      <div class="hero-mesh" aria-hidden="true"></div>
+      <div class="page-copy reveal-up">
+        <p class="eyebrow">Excellent reviews</p>
+        <h1>Customer confidence, presented with polish.</h1>
+        <p>Use this page to display real testimonials, review platform links, and the kind of experience homeowners can expect from Williams Air.</p>
+      </div>
+    </section>
+
+    <section class="review-wall section-light">
+      <div class="review-metrics reveal-up">
+        <div><strong>5-star</strong><span>Review-ready layout</span></div>
+        <div><strong>Family</strong><span>Owned accountability</span></div>
+        <div><strong>Clear</strong><span>Communication</span></div>
+      </div>
+      <div class="wall-grid">
+        <article class="wall-review reveal-up" data-tilt><div class="stars">*****</div><p>Professional, responsive, and incredibly clean work. The house finally feels balanced.</p><span>Homeowner</span></article>
+        <article class="wall-review reveal-up" data-tilt><div class="stars">*****</div><p>They explained everything without pressure and gave us options that made sense.</p><span>Service customer</span></article>
+        <article class="wall-review reveal-up" data-tilt><div class="stars">*****</div><p>Our AC was back up quickly, and the follow-up was excellent.</p><span>Cooling client</span></article>
+        <article class="wall-review reveal-up" data-tilt><div class="stars">*****</div><p>Clean installation, great communication, and a noticeable difference in comfort.</p><span>Installation customer</span></article>
+        <article class="wall-review reveal-up" data-tilt><div class="stars">*****</div><p>A local company that treats your home like it matters.</p><span>Williams Air customer</span></article>
+        <article class="wall-review reveal-up" data-tilt><div class="stars">*****</div><p>Easy scheduling, honest recommendations, and no corporate runaround.</p><span>Maintenance client</span></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-dark">
+    <div><img src="assets/logo-on-dark.png" alt="Williams Air" /><p>Excellent service starts with clear communication.</p></div>
+    <div class="footer-links"><a href="index.html">Home</a><a href="services.html">Services</a><a href="maintenance.html">Maintenance</a><a href="contact.html">Contact</a></div>
+    <a class="back-top" href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

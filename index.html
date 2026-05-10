@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en" data-page="home">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Williams Air | Family Owned Heating & Cooling</title>
+  <meta name="description" content="Williams Air is a family owned and operated HVAC company providing heating, cooling, maintenance, indoor air quality, and comfort diagnostics." />
+  <meta property="og:title" content="Williams Air | Heating & Cooling" />
+  <meta property="og:description" content="Modern HVAC service from a family owned and operated company." />
+  <meta property="og:image" content="assets/social-preview.jpg" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <div class="loader" aria-hidden="true">
+    <img src="assets/logo-on-dark.png" alt="" />
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <canvas id="airfield" aria-hidden="true"></canvas>
+  <div class="cursor-aura" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="Williams Air home">
+      <img src="assets/logo-on-dark.png" alt="Williams Air" />
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="services.html">Services</a>
+      <a href="maintenance.html">Maintenance</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="header-cta magnetic" href="contact.html">Request service</a>
+  </header>
+
+  <main>
+    <section class="hero section-dark" id="top" data-theme="cool">
+      <div class="hero-mesh" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="parallax-layer heat-orb" data-depth="-0.11" aria-hidden="true"></div>
+      <div class="parallax-layer cool-orb" data-depth="0.16" aria-hidden="true"></div>
+
+      <div class="hero-copy reveal-up">
+        <p class="eyebrow">Family owned and operated HVAC</p>
+        <h1><span>Comfort</span><span>that feels</span><span>designed.</span></h1>
+        <p class="hero-lead">Williams Air brings responsive heating, cooling, indoor air quality, and maintenance service together with careful diagnostics and a family-name level of accountability.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary magnetic" href="#contact">Start a service request</a>
+          <a class="btn btn-ghost magnetic" href="#comfort-lab">Use the service finder</a>
+        </div>
+        <div class="trust-row" aria-label="Company highlights">
+          <span><strong>Family owned</strong> and operated</span>
+          <span><strong>Excellent reviews</strong> from homeowners</span>
+          <span><strong>Heating + cooling</strong> done clearly</span>
+        </div>
+      </div>
+
+      <div class="hero-stage reveal-fade" aria-label="Animated Williams Air comfort display">
+        <div class="stage-ring ring-a"></div>
+        <div class="stage-ring ring-b"></div>
+        <div class="stage-ring ring-c"></div>
+        <img class="stage-logo" src="assets/logo-on-dark.png" alt="Williams Air logo" />
+        <div class="hero-thermostat glass-card" data-tilt aria-label="Interactive thermostat">
+          <div class="thermostat-meta">
+            <span>Smart thermostat</span>
+            <strong id="hero-mode">Balanced airflow</strong>
+          </div>
+          <div class="thermostat-dial" aria-hidden="true">
+            <div class="dial-center">
+              <span id="hero-temp">72</span><small>&deg;</small>
+            </div>
+          </div>
+          <div class="thermostat-controls" aria-label="Temperature controls">
+            <button class="thermostat-step" type="button" data-temp-step="-1" aria-label="Lower temperature">-</button>
+            <input id="hero-temp-range" class="hero-temp-range" type="range" min="62" max="80" value="72" aria-label="Adjust thermostat temperature" />
+            <button class="thermostat-step" type="button" data-temp-step="1" aria-label="Raise temperature">+</button>
+          </div>
+          <div class="thermostat-scale"><span>Cool</span><span>Set temp</span><span>Heat</span></div>
+        </div>
+        <div class="air-streaks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+
+      <a class="scroll-cue" href="#comfort-lab" aria-label="Scroll to service finder"><span></span>Explore</a>
+    </section>
+
+    <section class="comfort-lab section-light" id="comfort-lab">
+      <div class="section-kicker reveal-up">Service finder</div>
+      <div class="split-intro">
+        <h2 class="reveal-up">Start with what the house is doing.</h2>
+        <p class="reveal-up">Pick the symptom that matches the call. The finder gives homeowners a useful next step, explains what may be involved, and sets up a better service request before anyone touches the equipment.</p>
+      </div>
+
+      <div class="symptom-finder reveal-up" data-symptom-finder>
+        <div class="symptom-menu" role="tablist" aria-label="Common HVAC symptoms">
+          <button class="symptom-tab active" type="button" data-symptom="not-cooling" role="tab" aria-selected="true">
+            <span>Cooling</span>
+            AC runs but the house is warm
+          </button>
+          <button class="symptom-tab" type="button" data-symptom="no-heat" role="tab" aria-selected="false">
+            <span>Heating</span>
+            No heat or weak heat
+          </button>
+          <button class="symptom-tab" type="button" data-symptom="uneven" role="tab" aria-selected="false">
+            <span>Airflow</span>
+            One room never feels right
+          </button>
+          <button class="symptom-tab" type="button" data-symptom="water" role="tab" aria-selected="false">
+            <span>Drainage</span>
+            Water near the indoor unit
+          </button>
+          <button class="symptom-tab" type="button" data-symptom="air-quality" role="tab" aria-selected="false">
+            <span>Air quality</span>
+            Dust, odors, or humidity
+          </button>
+          <button class="symptom-tab" type="button" data-symptom="noise" role="tab" aria-selected="false">
+            <span>Noise</span>
+            New rattles, buzzing, or cycling
+          </button>
+        </div>
+
+        <article class="symptom-result glass-card" id="symptom-result" aria-live="polite">
+          <div class="symptom-result-head">
+            <span id="symptom-priority">Good service call</span>
+            <strong id="symptom-title">AC runs but the house is warm</strong>
+            <p id="symptom-copy">This usually points to airflow restriction, dirty coils, thermostat signal issues, outdoor unit trouble, drain safety switches, or refrigerant-side symptoms.</p>
+          </div>
+          <div class="symptom-columns">
+            <div>
+              <h3>Before you call</h3>
+              <ul id="symptom-before">
+                <li>Confirm the thermostat is set to cool and the fan is on auto.</li>
+                <li>Check whether the air filter is dirty or blocking airflow.</li>
+                <li>Look for ice on the indoor or outdoor refrigerant lines.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Williams Air will check</h3>
+              <ul id="symptom-checks">
+                <li>Filter restriction, blower operation, coil condition, and supply/return airflow.</li>
+                <li>Electrical controls, outdoor unit operation, drain safety, and refrigerant symptoms.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="symptom-action">
+            <p id="symptom-note">If the system is iced up, turn cooling off and use fan-only if advised so the equipment can thaw before diagnostics.</p>
+            <a class="btn btn-primary magnetic" href="#contact">Request service with this symptom</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="service-theater section-dark" id="services">
+      <div class="section-kicker reveal-up">Services</div>
+      <div class="service-layout">
+        <div class="service-copy reveal-up">
+          <h2>Service built around what the home is doing.</h2>
+          <p>Start with the symptom: warm air, no heat, short cycling, uneven rooms, clogged drains, dust, humidity, or high energy use. Williams Air checks the system path before recommending a repair, tune-up, duct fix, or replacement conversation.</p>
+          <a class="text-link" href="services.html">View full service details &rarr;</a>
+        </div>
+        <div class="service-grid" data-service-grid>
+          <button class="service-card active reveal-up" type="button" data-service="cooling" data-tilt>
+            <span>01</span><h3>Cooling diagnostics</h3><p>Warm air, weak airflow, frozen coils, drain issues, short cycling, and AC systems that cannot keep up.</p>
+          </button>
+          <button class="service-card reveal-up" type="button" data-service="heating" data-tilt>
+            <span>02</span><h3>Heating service</h3><p>Furnaces, heat pumps, ignition issues, auxiliary heat problems, uneven warmth, and cold-weather tune-ups.</p>
+          </button>
+          <button class="service-card reveal-up" type="button" data-service="maintenance" data-tilt>
+            <span>03</span><h3>Maintenance</h3><p>Filter, coil, drain, control, airflow, thermostat, and seasonal checks before peak heating or cooling demand.</p>
+          </button>
+          <button class="service-card reveal-up" type="button" data-service="air" data-tilt>
+            <span>04</span><h3>Airflow and IAQ</h3><p>Duct leakage, return-air paths, room balance, filtration, humidity, stale air, and dust concerns.</p>
+          </button>
+        </div>
+      </div>
+      <aside class="service-detail glass-card reveal-fade" id="service-detail" aria-live="polite">
+        <span>Cooling diagnostics</span>
+        <h3>Find out why the system is not keeping up.</h3>
+        <p>Williams Air checks the basics that actually affect comfort: filter restriction, blower operation, coil condition, drain behavior, thermostat signal, outdoor unit condition, and airflow through the home.</p>
+        <ul><li>Warm air or weak airflow</li><li>Drain and coil concerns</li><li>Repair or replacement guidance</li></ul>
+      </aside>
+    </section>
+
+    <section class="season-strip section-light" id="maintenance">
+      <div class="section-kicker reveal-up">Seasonal maintenance</div>
+      <div class="split-intro">
+        <h2 class="reveal-up">The easiest HVAC repair is the one you avoid.</h2>
+        <p class="reveal-up">Use this scroll-through planner to show customers what Williams Air checks before high-demand heating and cooling seasons.</p>
+      </div>
+      <div class="season-track" aria-label="Maintenance timeline">
+        <article class="season-card reveal-up" data-tilt><span>Spring</span><h3>Cooling tune-up</h3><p>Coils, airflow, drainage, electrical components, thermostat function, and system startup.</p></article>
+        <article class="season-card reveal-up" data-tilt><span>Summer</span><h3>Performance watch</h3><p>Humidity, filter restriction, hot-room complaints, and signs of struggling equipment.</p></article>
+        <article class="season-card reveal-up" data-tilt><span>Fall</span><h3>Heating safety check</h3><p>Ignition, heat exchanger visual review, controls, venting, and carbon monoxide awareness.</p></article>
+        <article class="season-card reveal-up" data-tilt><span>Winter</span><h3>Comfort balance</h3><p>Airflow adjustments, thermostat strategy, heat pump operation, and emergency readiness.</p></article>
+      </div>
+    </section>
+
+    <section class="process-stack section-dark" id="difference">
+      <div class="sticky-copy reveal-up">
+        <p class="section-kicker">The Williams Air difference</p>
+        <h2>Modern visuals. Old-school accountability.</h2>
+        <p>Family owned means the name on the website is the name behind the work. This section explains the service process without feeling like a pop-up ad.</p>
+      </div>
+      <div class="stack-cards">
+        <article class="stack-card reveal-up"><span>01</span><h3>Listen first</h3><p>We start with how the home feels, what changed, and what the customer has already noticed.</p></article>
+        <article class="stack-card reveal-up"><span>02</span><h3>Diagnose clearly</h3><p>Findings are explained in plain language: what failed, what is wearing, and what can wait.</p></article>
+        <article class="stack-card reveal-up"><span>03</span><h3>Install cleanly</h3><p>Work areas are protected, details are checked, and systems are tested before the job is complete.</p></article>
+        <article class="stack-card reveal-up"><span>04</span><h3>Follow through</h3><p>Reviews matter because service does not end when the truck leaves the driveway.</p></article>
+      </div>
+    </section>
+
+    <section class="review-studio section-light" id="reviews">
+      <div class="section-kicker reveal-up">Excellent reviews</div>
+      <div class="split-intro">
+        <h2 class="reveal-up">A reputation section that feels premium, not pasted on.</h2>
+        <p class="reveal-up">Replace the sample quotes with real customer reviews when you are ready. The carousel is already wired and responsive.</p>
+      </div>
+      <div class="review-console reveal-up">
+        <button class="review-nav" type="button" data-review-prev aria-label="Previous review">Prev</button>
+        <div class="review-card glass-card" id="review-card" aria-live="polite">
+          <div class="stars" aria-label="Five star review">*****</div>
+          <blockquote>Professional, responsive, and incredibly clean work. The house finally feels balanced.</blockquote>
+          <cite>Williams Air customer</cite>
+        </div>
+        <button class="review-nav" type="button" data-review-next aria-label="Next review">Next</button>
+      </div>
+      <div class="review-dots" data-review-dots aria-hidden="true"></div>
+    </section>
+
+    <section class="faq section-light" id="faq">
+      <div class="section-kicker reveal-up">Helpful answers</div>
+      <div class="faq-grid">
+        <div class="faq-copy reveal-up">
+          <h2>Fast answers before a homeowner calls.</h2>
+          <p>Informational pages build trust. These accordions are designed for common heating and cooling questions.</p>
+        </div>
+        <div class="accordion reveal-up">
+          <details open><summary>How often should HVAC maintenance be scheduled?</summary><p>Most homes benefit from seasonal service: cooling before summer and heating before winter. Williams Air can tailor maintenance around equipment age and usage.</p></details>
+          <details><summary>How do I know if I should repair or replace?</summary><p>Age, repair cost, comfort issues, efficiency, and warranty status all matter. The goal is to compare options clearly instead of pushing one answer.</p></details>
+          <details><summary>Can airflow problems be fixed without replacing the system?</summary><p>Often, yes. Filter restriction, duct layout, dampers, thermostat location, and return-air limitations can all affect comfort.</p></details>
+          <details><summary>Does Williams Air offer indoor air quality solutions?</summary><p>Yes. The website includes indoor air quality content for filtration, humidity, ventilation, duct concerns, and cleaner airflow.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-zone section-dark" id="contact">
+      <div class="contact-copy reveal-up">
+        <p class="section-kicker">Contact Williams Air</p>
+        <h2>Ready when your home needs heating or cooling help.</h2>
+        <p>Use the form to request service, ask a question, or get connected with Williams Air. The form is static for preview and can be connected to your preferred backend later.</p>
+        <div class="contact-highlights">
+          <span>Family owned</span><span>Heating</span><span>Cooling</span><span>Maintenance</span>
+        </div>
+      </div>
+      <form class="contact-form glass-card reveal-up" id="contact-form">
+        <label>Name<input name="name" required autocomplete="name" placeholder="Your name" /></label>
+        <label>Email<input name="email" required type="email" autocomplete="email" placeholder="you@example.com" /></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="(555) 012-4427" /></label>
+        <label>Service<select name="service"><option>AC repair or cooling</option><option>Heating service</option><option>Maintenance tune-up</option><option>Indoor air quality</option><option>Not sure yet</option></select></label>
+        <label class="full">Message<textarea name="message" rows="5" maxlength="600" placeholder="Tell us what is happening with your system..."></textarea><small><span id="char-count">0</span>/600</small></label>
+        <button class="btn btn-primary magnetic full" type="submit">Create service request</button>
+        <p class="form-status full" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer section-dark">
+    <div>
+      <img src="assets/logo-on-dark.png" alt="Williams Air" />
+      <p>Family owned and operated heating, cooling, maintenance, and indoor air comfort.</p>
+    </div>
+    <div class="footer-links">
+      <a href="services.html">Services</a>
+      <a href="maintenance.html">Maintenance</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a class="back-top" href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

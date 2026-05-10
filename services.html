@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en" data-page="services">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HVAC Services | Williams Air</title>
+  <meta name="description" content="Explore Williams Air HVAC services for AC repair, heating, heat pumps, maintenance, duct airflow, indoor air quality, and repair-versus-replacement guidance." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <canvas id="airfield" aria-hidden="true"></canvas>
+  <div class="cursor-aura" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="Williams Air home"><img src="assets/logo-on-dark.png" alt="Williams Air" /></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="services.html" aria-current="page">Services</a>
+      <a href="maintenance.html">Maintenance</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="header-cta magnetic" href="contact.html">Request service</a>
+  </header>
+
+  <main>
+    <section class="page-hero section-dark compact-hero services-hero" id="top">
+      <div class="hero-mesh" aria-hidden="true"></div>
+      <div class="page-copy reveal-up">
+        <p class="eyebrow">Williams Air services</p>
+        <h1>HVAC service that starts with the symptom.</h1>
+        <p>Cooling, heating, heat pumps, airflow, duct, maintenance, and indoor air quality work should not feel mysterious. This page explains what Williams Air checks, what problems each service solves, and when repair, maintenance, or replacement deserves a real conversation.</p>
+        <div class="hero-actions service-hero-actions">
+          <a class="btn btn-primary magnetic" href="contact.html">Request service</a>
+          <a class="btn btn-ghost magnetic" href="#repair-replace">Compare repair vs. replacement</a>
+        </div>
+      </div>
+      <aside class="service-hero-panel glass-card reveal-fade" aria-label="Service visit checklist">
+        <span>What a good visit looks at</span>
+        <ul>
+          <li>Thermostat settings and location</li>
+          <li>Filter condition and airflow restriction</li>
+          <li>Coils, blower, electrical controls, and drains</li>
+          <li>Duct leakage, return air, and room balance</li>
+          <li>Humidity, filtration, and indoor air concerns</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="service-library section-light" id="service-menu">
+      <div class="service-page-heading reveal-up">
+        <p class="section-kicker">Service menu</p>
+        <h2>Choose the problem, not a mystery package.</h2>
+        <p>Every home gives clues: rooms that never catch up, systems that short-cycle, drains that back up, filters that clog fast, or humidity that feels wrong. Williams Air uses those clues to narrow the real cause before recommending work.</p>
+      </div>
+
+      <div class="filter-row reveal-up" role="list" aria-label="Service filters">
+        <button class="filter-btn active" type="button" data-filter="all">All</button>
+        <button class="filter-btn" type="button" data-filter="cooling">Cooling</button>
+        <button class="filter-btn" type="button" data-filter="heating">Heating</button>
+        <button class="filter-btn" type="button" data-filter="maintenance">Maintenance</button>
+        <button class="filter-btn" type="button" data-filter="air">Airflow and IAQ</button>
+      </div>
+
+      <div class="library-grid service-info-grid">
+        <article class="library-card service-info-card reveal-up" data-category="cooling" data-tilt>
+          <span>Cooling repair</span>
+          <h2>AC diagnostics and repair</h2>
+          <p>For warm air, weak airflow, short cycling, frozen coils, drain leaks, unusual noises, or a system that runs but never catches up.</p>
+          <div class="service-card-block">
+            <strong>What we check</strong>
+            <ul>
+              <li>Filter restriction, blower operation, and supply/return airflow</li>
+              <li>Electrical controls, contactors, capacitors, and thermostat signal</li>
+              <li>Indoor coil, outdoor coil, condensate drain, and refrigerant symptoms</li>
+            </ul>
+          </div>
+          <div class="service-card-block">
+            <strong>Why it matters</strong>
+            <p>Dirty filters, blocked coils, or poor airflow can make equipment work harder, reduce comfort, and lead to avoidable failures.</p>
+          </div>
+        </article>
+
+        <article class="library-card service-info-card reveal-up" data-category="cooling" data-tilt>
+          <span>Cooling replacement</span>
+          <h2>AC and heat pump installation planning</h2>
+          <p>Replacement is not just a box swap. Good comfort depends on sizing, airflow, duct condition, refrigerant charge, and startup testing.</p>
+          <div class="service-card-block">
+            <strong>Planning includes</strong>
+            <ul>
+              <li>Home comfort goals, problem rooms, insulation, windows, and usage patterns</li>
+              <li>Equipment matching, thermostat options, and humidity expectations</li>
+              <li>Airflow setup, refrigerant charge verification, and final performance checks</li>
+            </ul>
+          </div>
+          <div class="service-card-block">
+            <strong>Avoid this</strong>
+            <p>Oversized systems can cycle too often, struggle with humidity, and shorten equipment life. Sizing should be based on the home, not a rule of thumb.</p>
+          </div>
+        </article>
+
+        <article class="library-card service-info-card reveal-up" data-category="heating" data-tilt>
+          <span>Heating repair</span>
+          <h2>Furnace and heat pump service</h2>
+          <p>For no heat, uneven rooms, odd smells, ignition trouble, frequent auxiliary heat, thermostat issues, or equipment that starts and stops repeatedly.</p>
+          <div class="service-card-block">
+            <strong>What we check</strong>
+            <ul>
+              <li>Thermostat call, controls, safety switches, blower, and heat delivery</li>
+              <li>Filter, ducts, registers, return air, and airflow across the indoor coil</li>
+              <li>Heat pump defrost behavior and backup heat operation when applicable</li>
+            </ul>
+          </div>
+          <div class="service-card-block">
+            <strong>Homeowner note</strong>
+            <p>Heat pumps need different thermostat habits than furnaces. Aggressive setbacks can trigger backup heat and raise energy use in some systems.</p>
+          </div>
+        </article>
+
+        <article class="library-card service-info-card reveal-up" data-category="maintenance" data-tilt>
+          <span>Preventive maintenance</span>
+          <h2>Seasonal HVAC tune-ups</h2>
+          <p>Maintenance is for catching small problems before peak weather turns them into no-cool or no-heat calls.</p>
+          <div class="service-card-block">
+            <strong>Cooling season focus</strong>
+            <ul>
+              <li>Filter condition, evaporator and condenser coil condition</li>
+              <li>Condensate drain, electrical connections, refrigerant symptoms, and airflow</li>
+              <li>Thermostat accuracy and system startup behavior</li>
+            </ul>
+          </div>
+          <div class="service-card-block">
+            <strong>Heating season focus</strong>
+            <p>Controls, blower operation, ignition or heat pump operation, safety devices, airflow, and comfort complaints before cold weather settles in.</p>
+          </div>
+        </article>
+
+        <article class="library-card service-info-card reveal-up" data-category="air" data-tilt>
+          <span>Ducts and airflow</span>
+          <h2>Room-to-room comfort balancing</h2>
+          <p>When one room is always hot, cold, stuffy, or noisy, the equipment may not be the only problem. Ducts and returns often decide how comfort feels.</p>
+          <div class="service-card-block">
+            <strong>What we look for</strong>
+            <ul>
+              <li>Closed or restricted registers, dirty filters, and blocked returns</li>
+              <li>Leaky, disconnected, undersized, or poorly insulated ducts</li>
+              <li>Rooms without enough return-air path when doors are closed</li>
+            </ul>
+          </div>
+          <div class="service-card-block">
+            <strong>Possible fixes</strong>
+            <p>Balancing, duct sealing, return-air improvements, register adjustments, or equipment airflow correction depending on what the home needs.</p>
+          </div>
+        </article>
+
+        <article class="library-card service-info-card reveal-up" data-category="air" data-tilt>
+          <span>Indoor air quality</span>
+          <h2>Filtration, humidity, and ventilation</h2>
+          <p>For dust, odors, stale air, dry winter air, sticky summer humidity, allergy concerns, or filter questions.</p>
+          <div class="service-card-block">
+            <strong>Good IAQ starts with</strong>
+            <ul>
+              <li>Source control: moisture, leaks, odors, dust, and pollutant sources</li>
+              <li>Ventilation and fresh-air strategy where appropriate</li>
+              <li>Filtration that improves air without choking system airflow</li>
+            </ul>
+          </div>
+          <div class="service-card-block">
+            <strong>Humidity target</strong>
+            <p>Many homes feel best when indoor relative humidity is managed around 30% to 50%, depending on season and home conditions.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="visit-flow section-dark">
+      <div class="section-kicker reveal-up">How service works</div>
+      <div class="split-intro">
+        <h2 class="reveal-up">A service call should leave you with answers.</h2>
+        <p class="reveal-up">The goal is to connect what you feel in the house with what the system is doing mechanically: airflow, controls, refrigerant-side performance, drains, ducts, and indoor conditions.</p>
+      </div>
+      <div class="flow-grid">
+        <article class="flow-step reveal-up"><span>01</span><h3>Listen to the symptoms</h3><p>Which rooms are uncomfortable, when it happens, what changed, how long the system runs, and whether filters, doors, or thermostat schedules are part of the pattern.</p></article>
+        <article class="flow-step reveal-up"><span>02</span><h3>Inspect the system path</h3><p>Thermostat, filter, blower, coils, outdoor unit, drains, ducts, registers, and return air are reviewed because comfort problems rarely come from one part alone.</p></article>
+        <article class="flow-step reveal-up"><span>03</span><h3>Explain the options</h3><p>You get plain-language findings: what is urgent, what can wait, what maintenance can solve, and when replacement should be evaluated.</p></article>
+        <article class="flow-step reveal-up"><span>04</span><h3>Test before leaving</h3><p>After repair or maintenance, the system is run and checked so the visit ends with verified operation, not just a replaced part.</p></article>
+      </div>
+    </section>
+
+    <section class="service-guidance section-light" id="repair-replace">
+      <div class="service-page-heading reveal-up">
+        <p class="section-kicker">Repair or replace</p>
+        <h2>Use the visit to make the decision, not guess at it.</h2>
+        <p>There is no honest one-line answer for every home. Age, repair cost, comfort history, duct condition, efficiency, warranty status, and whether the system was sized correctly all matter.</p>
+      </div>
+      <div class="decision-grid">
+        <article class="decision-card reveal-up">
+          <span>Repair may make sense when</span>
+          <ul>
+            <li>The system is newer, under warranty, or has had a solid maintenance history.</li>
+            <li>The failed part is isolated and the rest of the equipment tests normally.</li>
+            <li>Airflow, humidity, and room comfort are otherwise acceptable.</li>
+            <li>The repair buys meaningful life without hiding a larger comfort problem.</li>
+          </ul>
+        </article>
+        <article class="decision-card reveal-up">
+          <span>Evaluate replacement when</span>
+          <ul>
+            <li>The equipment is older, unreliable, inefficient, or no longer keeping the house comfortable.</li>
+            <li>Repairs are becoming frequent or expensive compared with long-term value.</li>
+            <li>The system is oversized, undersized, noisy, or unable to control humidity.</li>
+            <li>Duct or airflow issues need to be solved as part of a bigger comfort plan.</li>
+          </ul>
+        </article>
+        <aside class="decision-note reveal-up">
+          <strong>Ask for this before approving major work</strong>
+          <p>A clear diagnosis, the cause of failure, the condition of connected parts, expected lifespan after repair, and whether ducts or airflow are affecting performance.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="service-faq section-dark">
+      <div class="section-kicker reveal-up">Customer questions</div>
+      <div class="faq-grid">
+        <div class="faq-copy reveal-up">
+          <h2>Useful answers before someone calls.</h2>
+          <p>These are the questions homeowners usually have when deciding whether they need a repair, tune-up, duct review, or air quality conversation.</p>
+        </div>
+        <div class="accordion reveal-up">
+          <details open><summary>Why is one room always hotter or colder?</summary><p>Common causes include restricted airflow, leaky ducts, missing return-air paths, closed registers, insulation gaps, thermostat location, or equipment that is not moving the right amount of air.</p></details>
+          <details><summary>How often should I change my HVAC filter?</summary><p>Check it monthly during heavy heating or cooling use. Many homes need replacement every one to three months, and homes with pets, dust, or heavy system use may need more frequent changes.</p></details>
+          <details><summary>Why does my AC run but the house still feels humid?</summary><p>Humidity problems can come from oversized equipment, short run times, low airflow, dirty coils, duct leakage, drainage problems, or ventilation and moisture sources inside the home.</p></details>
+          <details><summary>Do better filters always help indoor air quality?</summary><p>Better filtration can help, but only if the system can handle the filter without reducing airflow. The right answer balances particle capture, pressure drop, filter cabinet fit, and system performance.</p></details>
+          <details><summary>Should I cover my outdoor unit in winter?</summary><p>Central AC units may be protected from debris, but heat pump outdoor units should not be covered during heating season because they need outdoor airflow to operate.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="service-cta section-light">
+      <div class="service-cta-panel reveal-up">
+        <p class="section-kicker">Ready for help?</p>
+        <h2>Tell Williams Air what your home is doing.</h2>
+        <p>Share the symptom, the room, the system type if you know it, and whether this is urgent. The more specific the starting point, the faster the visit can focus on the real issue.</p>
+        <a class="btn btn-primary magnetic" href="contact.html">Start a service request</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-dark">
+    <div><img src="assets/logo-on-dark.png" alt="Williams Air" /><p>Heating, cooling, maintenance, and indoor air quality from a family owned company.</p></div>
+    <div class="footer-links"><a href="index.html">Home</a><a href="maintenance.html">Maintenance</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></div>
+    <a class="back-top" href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
